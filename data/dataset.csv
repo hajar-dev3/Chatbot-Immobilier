@@ -1,0 +1,1123 @@
+text,intent
+salut horaires de l'agence s'il vous plait,contact_agence
+quel est le prix moyen d'un studio a marrakech,info_prix
+bonjour frais d'agence immobiliere,financement
+montre moi les biens a vendre a agadir,recherche_achat
+svp quels filtres sont disponibles svp,criteres_recherche
+quel est le prix moyen d'un villa a rabat,info_prix
+excusez moi numero de telephone de l'agence,contact_agence
+tu peux m'aider merci,aide
+c'est gentil merci chatbot,remerciement
+je veux voir l'annonce 262,details_annonce
+je cherche un riad a vendre a rabat,recherche_achat
+studio a vendre marrakech maximum 500000 dh,recherche_achat
+dis moi quels sont les frais de notaire svp,financement
+s'il vous plait quels documents faut-il pour louer,documents_location
+location villa agadir,recherche_location
+dis moi frais d'enregistrement achat immobilier ?,financement
+shukran !,remerciement
+j'aimerais savoir puis-je voir le logement sur place,visite
+combien de mois de depot de garantie s'il vous plait,documents_location
+dis moi quel apport faut-il pour acheter ?,financement
+puis-je chercher par budget ?,criteres_recherche
+je veux voir l'annonce 265,details_annonce
+quel apport faut-il pour acheter svp,financement
+c'est gentil merci tout le monde,remerciement
+j'aimerais savoir quelles sont tes fonctionnalites merci,aide
+salut dossier de location svp,documents_location
+merci et au revoir tout le monde,au_revoir
+je veux investir dans l'immobilier a fès,recherche_achat
+dossier de location svp,documents_location
+salut quels sont les frais de notaire,financement
+informations sur l'annonce 178,details_annonce
+combien coute la location d'un maison a casablanca,info_prix
+ou se trouve votre agence ?,contact_agence
+quand puis-je visiter ?,visite
+appartement a louer tétouan moins de 3000 dh par mois,recherche_location
+excusez moi puis-je chercher par budget,criteres_recherche
+y a-t-il des riads a louer a marrakech,recherche_location
+parle moi de l'annonce numero 85,details_annonce
+quels studios sont en vente a tétouan,recherche_achat
+je cherche a acheter un maison avec un budget de 1000000 dh,recherche_achat
+bonjour comment prendre rendez-vous pour une visite s'il vous plait,visite
+annonce 211 details,details_annonce
+peut-on visiter ce weekend,visite
+bonjour est-ce que quelqu'un peut m'aider,salutation
+excusez moi comment joindre un conseiller svp,contact_agence
+je cherche une location a fès budget 2000 dh,recherche_location
+je cherche une location a marrakech budget 4000 dh,recherche_location
+salut taux du credit immobilier s'il vous plait,financement
+svp puis-je voir le logement sur place,visite
+je cherche un maison de 3 chambres en location a marrakech,recherche_location
+dis moi puis-je avoir un credit pour acheter s'il vous plait,financement
+s'il vous plait quelles sont tes fonctionnalites,aide
+je cherche un studio de 3 chambres en location a marrakech,recherche_location
+j'aimerais savoir quand puis-je visiter,visite
+bonjour,salutation
+annonce 392 details,details_annonce
+je veux voir l'annonce 117,details_annonce
+quels filtres sont disponibles svp,criteres_recherche
+dossier de location,documents_location
+details annonce numero 397,details_annonce
+thanks tout le monde,remerciement
+excusez moi comment filtrer les annonces,criteres_recherche
+prix moyen des loyers a agadir,info_prix
+salut combien de frais en plus du prix d'achat merci,financement
+email de l'agence,contact_agence
+je cherche un villa a louer a agadir,recherche_location
+s'il vous plait comment ca marche ?,aide
+salut tout le monde,salutation
+je cherche a acheter un villa avec un budget de 2000000 dh,recherche_achat
+s'il vous plait quels sont les frais de notaire,financement
+s'il vous plait puis-je voir le logement sur place,visite
+bonjour quels documents faut-il pour louer svp,documents_location
+salut faut-il un garant pour louer,documents_location
+combien coute un studio a marrakech,info_prix
+dis moi que faut-il fournir pour une location ?,documents_location
+achat studio agadir,recherche_achat
+s'il vous plait comment ca marche svp,aide
+comment utiliser ce chatbot ?,aide
+je veux acheter un studio de 1 chambres a agadir,recherche_achat
+bonjour je veux acheter un logement ?,recherche_achat
+dis moi quels sont les criteres de recherche svp,criteres_recherche
+location appartement casablanca,recherche_location
+parle moi de l'annonce numero 206,details_annonce
+bonjour numero de telephone de l'agence s'il vous plait,contact_agence
+svp quelles sont les options de recherche merci,criteres_recherche
+bonjour je voudrais de l'aide chatbot,salutation
+quel est le prix moyen d'un studio a agadir,info_prix
+quel est le prix du m2 a agadir,info_prix
+j'aimerais savoir est-ce que je peux filtrer par nombre de chambres ?,criteres_recherche
+s'il vous plait quelles sont les options de recherche merci,criteres_recherche
+parfait merci !,remerciement
+je cherche un riad a vendre a casablanca,recherche_achat
+parfait merci chatbot,remerciement
+je veux voir l'annonce 255,details_annonce
+achat appartement 2 chambres budget 2000000 mad,recherche_achat
+salut comment utiliser ce chatbot merci,aide
+dis moi que sais-tu faire ?,aide
+parle moi de l'annonce numero 63,details_annonce
+details annonce numero 361,details_annonce
+excusez moi email de l'agence,contact_agence
+comment filtrer les annonces s'il vous plait,criteres_recherche
+ciao tout le monde,au_revoir
+je souhaite louer un logement a fès,recherche_location
+montre moi les locations disponibles a tanger,recherche_location
+s'il vous plait quels sont les criteres de recherche svp,criteres_recherche
+je souhaite louer un logement a tétouan,recherche_location
+comment affiner ma recherche,criteres_recherche
+montre l'annonce 374,details_annonce
+s'il vous plait faut-il un garant pour louer,documents_location
+excusez moi je voudrais visiter l'appartement svp,visite
+annonce 315 details,details_annonce
+bonjour je voudrais de l'aide,salutation
+appartement en location 3 chambres casablanca 8000 dh,recherche_location
+je cherche une location a marrakech budget 6000 dh,recherche_location
+puis-je chercher par budget,criteres_recherche
+prix moyen des loyers a marrakech,info_prix
+j'aimerais savoir sur quels criteres puis-je rechercher un logement ?,criteres_recherche
+je veux voir l'annonce 65,details_annonce
+je veux acheter un villa de 4 chambres a fès,recherche_achat
+svp comment filtrer les annonces svp,criteres_recherche
+je souhaite louer un logement a rabat,recherche_location
+achat riad 4 chambres budget 1.5 million mad,recherche_achat
+s'il vous plait puis-je chercher par budget,criteres_recherche
+s'il vous plait comment financer mon achat,financement
+prix moyen des loyers a rabat,info_prix
+details annonce numero 357,details_annonce
+je veux acheter un riad a rabat,recherche_achat
+je cherche un villa a vendre a tétouan,recherche_achat
+organiser une visite,visite
+quel est le loyer moyen a rabat,info_prix
+bonjour comment financer mon achat s'il vous plait,financement
+informations sur l'annonce 272,details_annonce
+hey chatbot,salutation
+y a-t-il des appartements a louer a tétouan,recherche_location
+dis moi puis-je voir le logement sur place merci,visite
+horaires de l'agence svp,contact_agence
+je cherche un studio de 4 chambres en location a rabat,recherche_location
+s'il vous plait explique moi ton role,aide
+bonjour comment affiner ma recherche,criteres_recherche
+s'il vous plait quelles sont tes fonctionnalites ?,aide
+bonjour tu peux m'aider svp,aide
+excusez moi quels sont les criteres de recherche merci,criteres_recherche
+s'il vous plait que sais-tu faire,aide
+j'aimerais savoir aide moi s'il vous plait,aide
+s'il vous plait je veux parler a un agent svp,contact_agence
+bonne journee chatbot,au_revoir
+j'aimerais savoir comment financer mon achat s'il vous plait,financement
+dis moi peut-on chercher par quartier,criteres_recherche
+dis moi que faut-il fournir pour une location,documents_location
+bonne journee,au_revoir
+quel apport faut-il pour acheter s'il vous plait,financement
+je dois partir a bientot tout le monde,au_revoir
+salut quels criteres puis-je utiliser pour la recherche,criteres_recherche
+salut combien de mois de depot de garantie merci,documents_location
+donne moi plus de details sur l'annonce 72,details_annonce
+peux-tu me decrire l'annonce 15,details_annonce
+svp peut-on visiter ce weekend s'il vous plait,visite
+vente villa casablanca 500000 dh,recherche_achat
+je cherche une location a rabat budget 2000 dh,recherche_location
+combien coute un villa a tanger,info_prix
+informations sur l'annonce 365,details_annonce
+reserver une visite merci,visite
+s'il vous plait email de l'agence,contact_agence
+prix du metre carre a agadir,info_prix
+taux du credit immobilier ?,financement
+montre moi les biens a vendre a fès,recherche_achat
+j'aimerais savoir quelles sont tes fonctionnalites s'il vous plait,aide
+bonjour comment ca marche merci,aide
+s'il vous plait que peux-tu faire,aide
+je veux louer un appartement a tétouan,recherche_location
+salut peut-on visiter ce weekend s'il vous plait,visite
+horaires de l'agence,contact_agence
+combien de frais en plus du prix d'achat,financement
+montre moi les locations disponibles a tétouan,recherche_location
+aide moi,aide
+achat studio 5 chambres budget 1500000 mad,recherche_achat
+quels filtres sont disponibles ?,criteres_recherche
+bonjour tout le monde,salutation
+appartement a louer agadir moins de 8000 dh par mois,recherche_location
+vente maison tétouan 1000000 dh,recherche_achat
+s'il vous plait taux du credit immobilier svp,financement
+vente riad casablanca 800k dh,recherche_achat
+y a-t-il des maisons a louer a fès,recherche_location
+je cherche un studio a vendre a marrakech,recherche_achat
+quels sont les criteres de recherche s'il vous plait,criteres_recherche
+a bientot svp,au_revoir
+est-ce que l'immobilier est cher a tanger,info_prix
+parle moi de l'annonce numero 128,details_annonce
+vente riad agadir 1.5 million dh,recherche_achat
+montre l'annonce 331,details_annonce
+y a-t-il des villas a louer a tanger,recherche_location
+salam alaykoum svp,salutation
+dis moi j'ai besoin d'aide s'il vous plait,aide
+excusez moi email de l'agence ?,contact_agence
+appartement en location 2 chambres meknès 4000 dh,recherche_location
+reserver une visite s'il vous plait,visite
+excusez moi adresse de l'agence,contact_agence
+au revoir chatbot,au_revoir
+montre l'annonce 168,details_annonce
+merci tout le monde,remerciement
+je cherche a acheter un studio avec un budget de 500000 dh,recherche_achat
+bonjour j'ai besoin d'aide,aide
+cherche location villa budget 4000 mad,recherche_location
+je cherche une location a rabat budget 8000 dh,recherche_location
+j'ai besoin d'aide ?,aide
+dis moi documents necessaires pour louer,documents_location
+je cherche un villa a louer a tanger,recherche_location
+salut puis-je chercher par budget s'il vous plait,criteres_recherche
+comment affiner ma recherche merci,criteres_recherche
+je veux acheter un villa de 1 chambres a casablanca,recherche_achat
+comment contacter l'agence merci,contact_agence
+ou se trouve votre agence s'il vous plait,contact_agence
+montre moi les locations disponibles a casablanca,recherche_location
+salam,salutation
+besoin d'une location de 1 chambres,recherche_location
+donne moi plus de details sur l'annonce 168,details_annonce
+besoin d'une location de 2 chambres,recherche_location
+maison a louer fès moins de 5000 dh par mois,recherche_location
+hey svp,salutation
+achat appartement agadir,recherche_achat
+excusez moi frais d'agence immobiliere svp,financement
+je souhaite acquérir un appartement,recherche_achat
+shukran tout le monde,remerciement
+frais d'agence immobiliere,financement
+peux-tu me decrire l'annonce 397,details_annonce
+villa a louer agadir moins de 5000 dh par mois,recherche_location
+s'il vous plait adresse de l'agence ?,contact_agence
+combien coute la location d'un villa a agadir,info_prix
+svp j'ai besoin d'aide s'il vous plait,aide
+y a-t-il des riads a louer a tanger,recherche_location
+je veux voir l'annonce 223,details_annonce
+excusez moi quelles sont les conditions du pret immobilier merci,financement
+quels filtres sont disponibles,criteres_recherche
+quel est le prix du m2 a casablanca,info_prix
+est-ce que je peux filtrer par nombre de chambres s'il vous plait,criteres_recherche
+svp horaires de l'agence svp,contact_agence
+dis moi je veux acheter un logement merci,recherche_achat
+montre moi les biens a vendre a tétouan,recherche_achat
+que peux-tu faire ?,aide
+parle moi de l'annonce numero 400,details_annonce
+location studio tétouan,recherche_location
+dis moi j'ai besoin d'aide ?,aide
+j'aimerais savoir comment constituer un dossier de location ?,documents_location
+coucou tout le monde,salutation
+dossier de location s'il vous plait,documents_location
+j'aimerais savoir comment contacter l'agence s'il vous plait,contact_agence
+a bientot chatbot,au_revoir
+a la prochaine !,au_revoir
+je veux investir dans l'immobilier a tanger,recherche_achat
+dis moi comment filtrer les annonces s'il vous plait,criteres_recherche
+s'il vous plait explique moi ton role merci,aide
+excusez moi comment contacter l'agence,contact_agence
+informations sur l'annonce 212,details_annonce
+je veux louer un villa a fès,recherche_location
+s'il vous plait quels papiers pour louer un appartement s'il vous plait,documents_location
+comment constituer un dossier de location s'il vous plait,documents_location
+je cherche un maison de 5 chambres en location a tétouan,recherche_location
+informations sur l'annonce 234,details_annonce
+j'aimerais savoir explique moi ton role merci,aide
+dis moi j'ai besoin d'aide merci,aide
+salut comment joindre un conseiller s'il vous plait,contact_agence
+maison en location 3 chambres meknès 6000 dh,recherche_location
+excusez moi que faut-il fournir pour une location,documents_location
+je voudrais louer un appartement pas cher,recherche_location
+svp je veux parler a un agent merci,contact_agence
+salam a bientot,au_revoir
+est-ce que l'immobilier est cher a meknès,info_prix
+dis moi comment affiner ma recherche ?,criteres_recherche
+achat riad fès,recherche_achat
+dis moi que peux-tu faire,aide
+annonce 246 details,details_annonce
+bonjour je veux visiter un bien svp,visite
+appartement a louer fès moins de 3 500 dh par mois,recherche_location
+je cherche une location a rabat budget 4000 dh,recherche_location
+comment ca marche s'il vous plait,aide
+bonjour que sais-tu faire s'il vous plait,aide
+j'aimerais savoir frais d'enregistrement achat immobilier,financement
+dis moi quels filtres sont disponibles merci,criteres_recherche
+bonjour adresse de l'agence,contact_agence
+thanks chatbot,remerciement
+studio en location 5 chambres meknès 8000 dh,recherche_location
+svp combien de frais en plus du prix d'achat ?,financement
+hello svp,salutation
+location appartement meknès,recherche_location
+j'aimerais savoir frais d'agence immobiliere,financement
+donne moi plus de details sur l'annonce 232,details_annonce
+excusez moi explique moi ton role,aide
+quel apport faut-il pour acheter,financement
+je cherche un villa a louer a meknès,recherche_location
+s'il vous plait combien de frais en plus du prix d'achat svp,financement
+explique moi ton role merci,aide
+je veux acheter un villa de 3 chambres a agadir,recherche_achat
+donne moi plus de details sur l'annonce 281,details_annonce
+montre l'annonce 128,details_annonce
+appartement en location 4 chambres fès 5000 dh,recherche_location
+j'aimerais savoir que sais-tu faire,aide
+bonjour est-ce que quelqu'un peut m'aider tout le monde,salutation
+studio a vendre meknès maximum 1.5 million dh,recherche_achat
+dis moi quel apport faut-il pour acheter svp,financement
+quel est le loyer moyen a tanger,info_prix
+dis moi je veux une location s'il vous plait,recherche_location
+donne moi plus de details sur l'annonce 149,details_annonce
+je cherche un villa a vendre a meknès,recherche_achat
+excusez moi comment utiliser ce chatbot merci,aide
+combien coute la location d'un studio a fès,info_prix
+je dois partir a bientot chatbot,au_revoir
+donne moi plus de details sur l'annonce 73,details_annonce
+bonjour je voudrais de l'aide svp,salutation
+hey !,salutation
+je veux parler a un agent,contact_agence
+je veux acheter un studio de 1 chambres a tanger,recherche_achat
+je cherche un appartement a louer a rabat,recherche_location
+faut-il un garant pour louer,documents_location
+je veux acheter un villa de 5 chambres a agadir,recherche_achat
+dis moi comment filtrer les annonces svp,criteres_recherche
+excusez moi dossier de location,documents_location
+tres utile merci,remerciement
+je veux acheter un maison a tanger,recherche_achat
+s'il vous plait quand puis-je visiter svp,visite
+bonjour tu peux m'aider,aide
+je veux louer un villa a casablanca,recherche_location
+quels appartements sont en vente a agadir,recherche_achat
+salam a bientot chatbot,au_revoir
+je souhaite louer un logement a casablanca,recherche_location
+merci beaucoup tout le monde,remerciement
+location riad rabat,recherche_location
+achat studio 1 chambres budget 1000000 mad,recherche_achat
+cherche location studio budget 3000 mad,recherche_location
+details annonce numero 48,details_annonce
+dis moi quels papiers pour louer un appartement svp,documents_location
+frais d'enregistrement achat immobilier,financement
+je cherche a acheter un riad avec un budget de 500000 dh,recherche_achat
+excusez moi comment constituer un dossier de location merci,documents_location
+studio a louer tétouan moins de 4000 dh par mois,recherche_location
+puis-je voir le logement sur place s'il vous plait,visite
+svp je voudrais visiter l'appartement svp,visite
+informations sur l'annonce 134,details_annonce
+merci pour votre aide !,remerciement
+je veux investir dans l'immobilier a agadir,recherche_achat
+au revoir tout le monde,au_revoir
+salut chatbot tout le monde,salutation
+sur quels criteres puis-je rechercher un logement,criteres_recherche
+je cherche un riad de 1 chambres en location a meknès,recherche_location
+dis moi combien de mois de caution,documents_location
+quelles sont les conditions du pret immobilier s'il vous plait,financement
+dis moi taux du credit immobilier s'il vous plait,financement
+shukran svp,remerciement
+comment financer mon achat,financement
+coucou chatbot,salutation
+j'aimerais savoir documents necessaires pour louer s'il vous plait,documents_location
+je veux visiter un bien ?,visite
+dis moi quels filtres sont disponibles,criteres_recherche
+excusez moi je veux parler a un agent svp,contact_agence
+maison a louer marrakech moins de 3 500 dh par mois,recherche_location
+svp reserver une visite,visite
+details annonce numero 53,details_annonce
+s'il vous plait comment joindre un conseiller s'il vous plait,contact_agence
+je cherche un maison a louer a casablanca,recherche_location
+bonjour !,salutation
+bonjour explique moi ton role s'il vous plait,aide
+informations sur l'annonce 49,details_annonce
+achat studio tanger,recherche_achat
+parle moi de l'annonce numero 16,details_annonce
+dis moi comment constituer un dossier de location,documents_location
+combien de mois de caution s'il vous plait,documents_location
+j'aimerais savoir que peux-tu faire merci,aide
+montre moi les biens a vendre a casablanca,recherche_achat
+svp comment obtenir un credit immobilier svp,financement
+excusez moi est-ce que je peux filtrer par nombre de chambres merci,criteres_recherche
+bonjour comment affiner ma recherche merci,criteres_recherche
+bonjour comment joindre un conseiller,contact_agence
+horaires de l'agence s'il vous plait,contact_agence
+bonjour comment filtrer les annonces s'il vous plait,criteres_recherche
+svp quels sont les frais de notaire svp,financement
+je cherche un studio a vendre a tanger,recherche_achat
+merci svp,remerciement
+quel est le loyer moyen a meknès,info_prix
+quel est le prix du m2 a fès,info_prix
+j'aimerais savoir combien de mois de depot de garantie s'il vous plait,documents_location
+les prix sont-ils eleves a fès,info_prix
+excusez moi comment ca marche merci,aide
+genial merci !,remerciement
+a la prochaine,au_revoir
+dis moi reserver une visite s'il vous plait,visite
+je souhaite louer un logement a marrakech,recherche_location
+bonjour je veux visiter un bien,visite
+bonjour frais d'enregistrement achat immobilier merci,financement
+s'il vous plait combien de frais en plus du prix d'achat ?,financement
+quand puis-je visiter,visite
+dis moi tu peux m'aider s'il vous plait,aide
+je cherche un riad de 5 chambres en location a meknès,recherche_location
+je veux acheter un riad de 2 chambres a agadir,recherche_achat
+au revoir !,au_revoir
+dis moi je veux visiter un bien merci,visite
+salut puis-je voir le logement sur place,visite
+dis moi documents necessaires pour louer merci,documents_location
+salam a bientot !,au_revoir
+details annonce numero 245,details_annonce
+maison a vendre rabat maximum 2000000 dh,recherche_achat
+bonsoir !,salutation
+svp ou se trouve votre agence,contact_agence
+svp je veux une location svp,recherche_location
+taux du credit immobilier,financement
+bonjour que faut-il fournir pour une location,documents_location
+montre l'annonce 9,details_annonce
+je cherche un studio a louer a rabat,recherche_location
+details annonce numero 68,details_annonce
+quelles sont les conditions du pret immobilier ?,financement
+dis moi numero de telephone de l'agence svp,contact_agence
+j'aimerais savoir quels papiers pour louer un appartement ?,documents_location
+a la prochaine tout le monde,au_revoir
+svp quelles sont les options de recherche svp,criteres_recherche
+j'aimerais savoir quand puis-je visiter svp,visite
+combien coute un villa a marrakech,info_prix
+parle moi de l'annonce numero 76,details_annonce
+excusez moi frais d'agence immobiliere merci,financement
+bonjour comment filtrer les annonces,criteres_recherche
+excusez moi quand puis-je visiter,visite
+je cherche un villa de 4 chambres en location a casablanca,recherche_location
+maison a vendre tanger maximum 1000000 dh,recherche_achat
+prix du metre carre a marrakech,info_prix
+je veux acheter un maison a marrakech,recherche_achat
+je veux acheter un villa de 5 chambres a casablanca,recherche_achat
+details annonce numero 272,details_annonce
+location pas chere a meknès,recherche_location
+comment ca marche,aide
+parfait merci svp,remerciement
+s'il vous plait frais d'enregistrement achat immobilier ?,financement
+bonsoir,salutation
+salut comment obtenir un credit immobilier ?,financement
+je veux acheter un studio de 4 chambres a agadir,recherche_achat
+comment obtenir un credit immobilier svp,financement
+svp horaires de l'agence ?,contact_agence
+salut comment contacter l'agence svp,contact_agence
+thanks !,remerciement
+salut puis-je chercher par budget ?,criteres_recherche
+combien coute la location d'un appartement a tétouan,info_prix
+tres utile merci tout le monde,remerciement
+super merci chatbot,remerciement
+bonjour taux du credit immobilier ?,financement
+les prix sont-ils eleves a casablanca,info_prix
+salut chatbot,salutation
+je cherche un studio a louer a tanger,recherche_location
+y a-t-il des studios a louer a tanger,recherche_location
+a la prochaine chatbot,au_revoir
+j'aimerais savoir dossier de location s'il vous plait,documents_location
+c'est gentil merci !,remerciement
+numero de telephone de l'agence svp,contact_agence
+excusez moi comment obtenir un credit immobilier merci,financement
+location studio rabat,recherche_location
+comment financer mon achat svp,financement
+donne moi plus de details sur l'annonce 75,details_annonce
+je veux visiter un bien s'il vous plait,visite
+j'aimerais savoir j'ai besoin d'aide merci,aide
+je dois partir a bientot !,au_revoir
+svp comment contacter l'agence,contact_agence
+s'il vous plait je veux acheter un logement svp,recherche_achat
+montre l'annonce 159,details_annonce
+prix du metre carre a fès,info_prix
+puis-je voir le logement sur place,visite
+je cherche un maison de 2 chambres en location a fès,recherche_location
+montre moi les biens a vendre a tanger,recherche_achat
+tres utile merci svp,remerciement
+montre l'annonce 185,details_annonce
+salut que peux-tu faire,aide
+location maison marrakech,recherche_location
+svp sur quels criteres puis-je rechercher un logement s'il vous plait,criteres_recherche
+informations sur l'annonce 389,details_annonce
+montre moi les locations disponibles a rabat,recherche_location
+s'il vous plait comment constituer un dossier de location s'il vous plait,documents_location
+salut !,salutation
+cherche location riad budget 5000 mad,recherche_location
+comment prendre rendez-vous pour une visite,visite
+svp organiser une visite,visite
+s'il vous plait que faut-il fournir pour une location,documents_location
+comment ca marche merci,aide
+salut chatbot svp,salutation
+bonjour comment ca marche svp,aide
+bonsoir tout le monde,salutation
+dis moi quelles sont tes fonctionnalites ?,aide
+svp combien de mois de caution s'il vous plait,documents_location
+y a-t-il des appartements a louer a fès,recherche_location
+je veux voir l'annonce 172,details_annonce
+montre moi les locations disponibles a fès,recherche_location
+annonce 197 details,details_annonce
+je cherche a acheter un villa avec un budget de 800 000 dh,recherche_achat
+bonjour quels sont les frais de notaire svp,financement
+maison en location 4 chambres agadir 8000 dh,recherche_location
+je cherche un studio a vendre a meknès,recherche_achat
+je veux une location s'il vous plait,recherche_location
+dis moi sur quels criteres puis-je rechercher un logement,criteres_recherche
+faut-il un garant pour louer s'il vous plait,documents_location
+je veux acheter un riad de 3 chambres a agadir,recherche_achat
+peut-on chercher par quartier svp,criteres_recherche
+je veux acheter un studio a meknès,recherche_achat
+salut je veux une location svp,recherche_location
+super merci,remerciement
+salam alaykoum !,salutation
+a bientot,au_revoir
+hey,salutation
+excusez moi documents necessaires pour louer s'il vous plait,documents_location
+excusez moi ou se trouve votre agence,contact_agence
+documents necessaires pour louer svp,documents_location
+salut email de l'agence s'il vous plait,contact_agence
+j'aimerais savoir puis-je avoir un credit pour acheter merci,financement
+s'il vous plait comment constituer un dossier de location merci,documents_location
+maison en location 1 chambres casablanca 5000 dh,recherche_location
+je cherche un appartement de 4 chambres en location a rabat,recherche_location
+shukran,remerciement
+vente villa tanger 1500000 dh,recherche_achat
+bonne journee !,au_revoir
+ciao chatbot,au_revoir
+j'aimerais savoir comment constituer un dossier de location s'il vous plait,documents_location
+bonjour quelles sont les options de recherche ?,criteres_recherche
+salut quelles sont tes fonctionnalites merci,aide
+bonjour est-ce que quelqu'un peut m'aider chatbot,salutation
+tu peux m'aider s'il vous plait,aide
+combien coute la location d'un riad a rabat,info_prix
+montre l'annonce 58,details_annonce
+riad a vendre fès maximum 1000000 dh,recherche_achat
+details annonce numero 72,details_annonce
+besoin d'une location de 5 chambres,recherche_location
+bonjour quels sont les criteres de recherche ?,criteres_recherche
+dis moi quelles sont les conditions du pret immobilier ?,financement
+je veux acheter un maison de 3 chambres a tétouan,recherche_achat
+donne moi plus de details sur l'annonce 384,details_annonce
+svp quand puis-je visiter s'il vous plait,visite
+je cherche a acheter un studio avec un budget de 1.5 million dh,recherche_achat
+quel est le prix moyen d'un appartement a agadir,info_prix
+que faut-il fournir pour une location,documents_location
+je cherche a acheter un maison avec un budget de 800 000 dh,recherche_achat
+est-ce que l'immobilier est cher a agadir,info_prix
+quelles sont les options de recherche svp,criteres_recherche
+cherche location studio budget 3 500 mad,recherche_location
+achat riad tétouan,recherche_achat
+je cherche un maison a vendre a agadir,recherche_achat
+combien coute un studio a tanger,info_prix
+maison en location 3 chambres casablanca 6000 dh,recherche_location
+cherche location villa budget 5000 mad,recherche_location
+je veux une location,recherche_location
+ciao svp,au_revoir
+je cherche un maison de 1 chambres en location a agadir,recherche_location
+salut peut-on visiter ce weekend ?,visite
+s'il vous plait numero de telephone de l'agence s'il vous plait,contact_agence
+j'aimerais savoir quels papiers pour louer un appartement s'il vous plait,documents_location
+bonjour adresse de l'agence merci,contact_agence
+quels papiers pour louer un appartement s'il vous plait,documents_location
+coucou !,salutation
+comment constituer un dossier de location,documents_location
+quel est le prix moyen d'un riad a marrakech,info_prix
+bonjour quels sont les frais de notaire,financement
+merci chatbot,remerciement
+quel est le prix du m2 a rabat,info_prix
+combien coute la location d'un villa a rabat,info_prix
+annonce 164 details,details_annonce
+bonjour je voudrais de l'aide !,salutation
+s'il vous plait taux du credit immobilier,financement
+parle moi de l'annonce numero 331,details_annonce
+riad a vendre fès maximum 800 000 dh,recherche_achat
+j'aimerais savoir quel apport faut-il pour acheter ?,financement
+j'aimerais savoir je veux acheter un logement svp,recherche_achat
+achat riad casablanca,recherche_achat
+je veux acheter un logement,recherche_achat
+je veux acheter un studio de 1 chambres a tétouan,recherche_achat
+montre moi les locations disponibles a agadir,recherche_location
+reserver une visite,visite
+excusez moi est-ce que je peux filtrer par nombre de chambres s'il vous plait,criteres_recherche
+s'il vous plait quels criteres puis-je utiliser pour la recherche s'il vous plait,criteres_recherche
+salam svp,salutation
+excusez moi ou se trouve votre agence merci,contact_agence
+j'aimerais savoir comment joindre un conseiller,contact_agence
+dis moi comment utiliser ce chatbot merci,aide
+location riad agadir,recherche_location
+quels papiers pour louer un appartement,documents_location
+j'ai besoin d'aide,aide
+excusez moi quelles sont les options de recherche svp,criteres_recherche
+combien coute la location d'un appartement a rabat,info_prix
+achat maison 5 chambres budget 800 000 mad,recherche_achat
+je veux louer un studio a tétouan,recherche_location
+montre l'annonce 188,details_annonce
+au revoir,au_revoir
+dis moi horaires de l'agence s'il vous plait,contact_agence
+svp puis-je chercher par budget,criteres_recherche
+dis moi je veux une location ?,recherche_location
+numero de telephone de l'agence ?,contact_agence
+excusez moi faut-il un garant pour louer,documents_location
+peux-tu me decrire l'annonce 73,details_annonce
+montre l'annonce 43,details_annonce
+quels criteres puis-je utiliser pour la recherche,criteres_recherche
+je cherche une location a fès budget 3000 dh,recherche_location
+peux-tu me decrire l'annonce 166,details_annonce
+prix moyen des loyers a meknès,info_prix
+j'aimerais savoir comment utiliser ce chatbot svp,aide
+excusez moi quelles sont les conditions du pret immobilier,financement
+puis-je voir le logement sur place merci,visite
+quelles sont tes fonctionnalites,aide
+excusez moi je veux acheter un logement merci,recherche_achat
+genial merci,remerciement
+bonjour chatbot,salutation
+svp ou se trouve votre agence s'il vous plait,contact_agence
+je cherche a acheter un studio avec un budget de 2000000 dh,recherche_achat
+merci pour votre aide,remerciement
+bonjour organiser une visite,visite
+hello,salutation
+je veux investir dans l'immobilier a rabat,recherche_achat
+je veux louer un appartement a marrakech,recherche_location
+bonjour est-ce que quelqu'un peut m'aider !,salutation
+taux du credit immobilier merci,financement
+je cherche a acheter un riad avec un budget de 800k dh,recherche_achat
+peut-on chercher par quartier,criteres_recherche
+peux-tu me decrire l'annonce 315,details_annonce
+peux-tu me decrire l'annonce 255,details_annonce
+achat appartement 5 chambres budget 2000000 mad,recherche_achat
+excusez moi quelles sont tes fonctionnalites,aide
+vente studio rabat 1.5 million dh,recherche_achat
+salut puis-je avoir un credit pour acheter merci,financement
+annonce 196 details,details_annonce
+cherche location villa budget 2000 mad,recherche_location
+genial merci tout le monde,remerciement
+je veux acheter un maison a agadir,recherche_achat
+salam chatbot,salutation
+svp sur quels criteres puis-je rechercher un logement svp,criteres_recherche
+hey tout le monde,salutation
+je cherche une location a casablanca budget 4000 dh,recherche_location
+svp peut-on chercher par quartier s'il vous plait,criteres_recherche
+vente villa tétouan 1500000 dh,recherche_achat
+quels riads sont en vente a tétouan,recherche_achat
+peux-tu me decrire l'annonce 361,details_annonce
+dis moi comment ca marche,aide
+est-ce que je peux filtrer par nombre de chambres,criteres_recherche
+achat appartement tétouan,recherche_achat
+prix moyen des loyers a tanger,info_prix
+donne moi plus de details sur l'annonce 31,details_annonce
+salut chatbot !,salutation
+salam tout le monde,salutation
+comment financer mon achat s'il vous plait,financement
+combien coute la location d'un maison a rabat,info_prix
+bonjour horaires de l'agence s'il vous plait,contact_agence
+je cherche un maison de 3 chambres en location a fès,recherche_location
+achat riad 3 chambres budget 800 000 mad,recherche_achat
+excusez moi comment obtenir un credit immobilier,financement
+quelles sont les options de recherche,criteres_recherche
+svp je veux parler a un agent,contact_agence
+je veux louer un studio a rabat,recherche_location
+svp tu peux m'aider merci,aide
+est-ce que l'immobilier est cher a fès,info_prix
+informations sur l'annonce 156,details_annonce
+salut comment affiner ma recherche merci,criteres_recherche
+comment contacter l'agence ?,contact_agence
+combien de mois de caution merci,documents_location
+puis-je avoir un credit pour acheter,financement
+bonjour explique moi ton role,aide
+merci et au revoir svp,au_revoir
+besoin d'une location de 4 chambres,recherche_location
+tres utile merci !,remerciement
+dis moi je voudrais visiter l'appartement svp,visite
+salut quels filtres sont disponibles merci,criteres_recherche
+informations sur l'annonce 232,details_annonce
+merci et au revoir chatbot,au_revoir
+bye tout le monde,au_revoir
+bonjour combien de mois de depot de garantie svp,documents_location
+s'il vous plait que sais-tu faire merci,aide
+je veux acheter un maison a rabat,recherche_achat
+j'aimerais savoir adresse de l'agence ?,contact_agence
+combien coute un maison a meknès,info_prix
+dis moi horaires de l'agence ?,contact_agence
+coucou svp,salutation
+j'aimerais savoir quels criteres puis-je utiliser pour la recherche,criteres_recherche
+tu peux m'aider,aide
+je dois partir a bientot svp,au_revoir
+bonjour quand puis-je visiter ?,visite
+s'il vous plait quels sont les criteres de recherche ?,criteres_recherche
+studio a vendre casablanca maximum 1500000 dh,recherche_achat
+je cherche un appartement de 4 chambres en location a marrakech,recherche_location
+je veux voir l'annonce 62,details_annonce
+merci,remerciement
+s'il vous plait aide moi ?,aide
+parfait merci,remerciement
+bonjour quels criteres puis-je utiliser pour la recherche s'il vous plait,criteres_recherche
+bonjour organiser une visite svp,visite
+j'aimerais savoir peut-on chercher par quartier,criteres_recherche
+quels villas sont en vente a tétouan,recherche_achat
+appartement a vendre fès maximum 500000 dh,recherche_achat
+je veux investir dans l'immobilier a tétouan,recherche_achat
+salut reserver une visite ?,visite
+location pas chere a fès,recherche_location
+prix moyen des loyers a tétouan,info_prix
+que peux-tu faire merci,aide
+bonjour je veux visiter un bien ?,visite
+je veux voir l'annonce 92,details_annonce
+excusez moi frais d'agence immobiliere,financement
+dis moi frais d'agence immobiliere ?,financement
+location pas chere a casablanca,recherche_location
+annonce 242 details,details_annonce
+excusez moi comment affiner ma recherche merci,criteres_recherche
+combien coute un villa a agadir,info_prix
+bonjour je veux acheter un logement merci,recherche_achat
+a bientot tout le monde,au_revoir
+salut puis-je avoir un credit pour acheter svp,financement
+villa a louer agadir moins de 3 500 dh par mois,recherche_location
+s'il vous plait quels papiers pour louer un appartement,documents_location
+dis moi comment prendre rendez-vous pour une visite s'il vous plait,visite
+svp documents necessaires pour louer s'il vous plait,documents_location
+informations sur l'annonce 78,details_annonce
+quels documents faut-il pour louer ?,documents_location
+studio a louer rabat moins de 6000 dh par mois,recherche_location
+salut aide moi,aide
+dis moi quels documents faut-il pour louer,documents_location
+est-ce que l'immobilier est cher a marrakech,info_prix
+quels maisons sont en vente a casablanca,recherche_achat
+dis moi tu peux m'aider ?,aide
+bye,au_revoir
+bonjour quelles sont les conditions du pret immobilier s'il vous plait,financement
+salut frais d'agence immobiliere merci,financement
+studio en location 5 chambres marrakech 6000 dh,recherche_location
+merci pour votre aide chatbot,remerciement
+location studio fès,recherche_location
+annonce 323 details,details_annonce
+excusez moi comment contacter l'agence svp,contact_agence
+thanks svp,remerciement
+bonne journee svp,au_revoir
+j'aimerais savoir je veux une location merci,recherche_location
+location maison tétouan,recherche_location
+excusez moi quels sont les frais de notaire ?,financement
+svp documents necessaires pour louer svp,documents_location
+donne moi plus de details sur l'annonce 180,details_annonce
+achat riad 1 chambres budget 800 000 mad,recherche_achat
+merci beaucoup,remerciement
+salut taux du credit immobilier ?,financement
+salut je voudrais visiter l'appartement ?,visite
+svp quels papiers pour louer un appartement,documents_location
+faut-il un garant pour louer merci,documents_location
+je cherche un villa a louer a casablanca,recherche_location
+salut quelles sont tes fonctionnalites svp,aide
+prix du metre carre a meknès,info_prix
+adresse de l'agence s'il vous plait,contact_agence
+combien coute la location d'un appartement a agadir,info_prix
+details annonce numero 370,details_annonce
+svp aide moi ?,aide
+vente riad fès 500000 dh,recherche_achat
+salam alaykoum chatbot,salutation
+j'aimerais savoir quels criteres puis-je utiliser pour la recherche merci,criteres_recherche
+c'est gentil merci,remerciement
+je voudrais louer un riad pas cher,recherche_location
+location riad tanger,recherche_location
+dis moi puis-je avoir un credit pour acheter ?,financement
+je veux voir l'annonce 135,details_annonce
+merci beaucoup !,remerciement
+parle moi de l'annonce numero 7,details_annonce
+je souhaite louer un logement a meknès,recherche_location
+s'il vous plait tu peux m'aider,aide
+organiser une visite merci,visite
+achat maison 5 chambres budget 2000000 mad,recherche_achat
+bonjour quels documents faut-il pour louer s'il vous plait,documents_location
+donne moi plus de details sur l'annonce 24,details_annonce
+dis moi combien de mois de depot de garantie svp,documents_location
+quel est le prix moyen d'un appartement a marrakech,info_prix
+villa a louer rabat moins de 3000 dh par mois,recherche_location
+combien coute un riad a marrakech,info_prix
+bonjour organiser une visite merci,visite
+vente villa fès 1.5 million dh,recherche_achat
+s'il vous plait organiser une visite,visite
+je veux louer un maison a casablanca,recherche_location
+combien coute la location d'un maison a tanger,info_prix
+dis moi quelles sont tes fonctionnalites,aide
+salut,salutation
+s'il vous plait dossier de location,documents_location
+s'il vous plait peut-on visiter ce weekend,visite
+quels sont les criteres de recherche,criteres_recherche
+salut dossier de location,documents_location
+quel est le prix moyen d'un villa a tétouan,info_prix
+je cherche un maison a vendre a tanger,recherche_achat
+excusez moi frais d'enregistrement achat immobilier,financement
+annonce 222 details,details_annonce
+j'aimerais savoir puis-je chercher par budget s'il vous plait,criteres_recherche
+c'est gentil merci svp,remerciement
+s'il vous plait tu peux m'aider ?,aide
+ciao !,au_revoir
+achat maison 2 chambres budget 1.5 million mad,recherche_achat
+je cherche un appartement de 3 chambres en location a agadir,recherche_location
+annonce 258 details,details_annonce
+combien coute un studio a fès,info_prix
+je cherche une location a fès budget 3 500 dh,recherche_location
+je cherche un maison a louer a tanger,recherche_location
+quels maisons sont en vente a marrakech,recherche_achat
+quels sont les criteres de recherche ?,criteres_recherche
+j'aimerais savoir que peux-tu faire,aide
+dis moi je voudrais visiter l'appartement,visite
+s'il vous plait j'ai besoin d'aide,aide
+quel est le prix du m2 a meknès,info_prix
+comment joindre un conseiller merci,contact_agence
+achat riad meknès,recherche_achat
+salut est-ce que je peux filtrer par nombre de chambres merci,criteres_recherche
+thanks,remerciement
+informations sur l'annonce 291,details_annonce
+vente riad tanger 800 000 dh,recherche_achat
+excusez moi email de l'agence s'il vous plait,contact_agence
+comment prendre rendez-vous pour une visite ?,visite
+adresse de l'agence,contact_agence
+maison a louer fès moins de 6000 dh par mois,recherche_location
+parle moi de l'annonce numero 275,details_annonce
+villa a vendre marrakech maximum 1500000 dh,recherche_achat
+excusez moi je veux acheter un logement,recherche_achat
+j'aimerais savoir je veux parler a un agent merci,contact_agence
+villa a vendre meknès maximum 1000000 dh,recherche_achat
+merci beaucoup svp,remerciement
+achat studio marrakech,recherche_achat
+y a-t-il des riads a louer a fès,recherche_location
+s'il vous plait puis-je chercher par budget s'il vous plait,criteres_recherche
+combien coute un studio a tétouan,info_prix
+svp faut-il un garant pour louer,documents_location
+y a-t-il des studios a louer a tétouan,recherche_location
+je cherche a acheter un villa avec un budget de 1500000 dh,recherche_achat
+villa a vendre rabat maximum 1000000 dh,recherche_achat
+svp combien de mois de caution ?,documents_location
+que sais-tu faire,aide
+je veux acheter un maison a meknès,recherche_achat
+cherche location maison budget 3 500 mad,recherche_location
+maison en location 4 chambres meknès 4000 dh,recherche_location
+svp quelles sont les options de recherche ?,criteres_recherche
+cherche location riad budget 2000 mad,recherche_location
+quel est le prix moyen d'un riad a tanger,info_prix
+montre l'annonce 162,details_annonce
+s'il vous plait aide moi s'il vous plait,aide
+bye svp,au_revoir
+quels maisons sont en vente a tétouan,recherche_achat
+riad a vendre tanger maximum 500000 dh,recherche_achat
+salam alaykoum tout le monde,salutation
+bonjour je voudrais de l'aide tout le monde,salutation
+comment obtenir un credit immobilier,financement
+quels sont les frais de notaire,financement
+bonjour je veux parler a un agent ?,contact_agence
+hello tout le monde,salutation
+hello chatbot,salutation
+salam a bientot svp,au_revoir
+je veux acheter un studio a casablanca,recherche_achat
+salut dossier de location s'il vous plait,documents_location
+maison a louer tanger moins de 5000 dh par mois,recherche_location
+bonjour que sais-tu faire,aide
+annonce 96 details,details_annonce
+bye chatbot,au_revoir
+explique moi ton role,aide
+y a-t-il des maisons a louer a rabat,recherche_location
+combien de mois de depot de garantie ?,documents_location
+svp quels filtres sont disponibles ?,criteres_recherche
+location pas chere a rabat,recherche_location
+svp comment obtenir un credit immobilier,financement
+salut aide moi svp,aide
+a la prochaine svp,au_revoir
+salut sur quels criteres puis-je rechercher un logement s'il vous plait,criteres_recherche
+achat villa agadir,recherche_achat
+j'aimerais savoir comment filtrer les annonces s'il vous plait,criteres_recherche
+location appartement tétouan,recherche_location
+dis moi aide moi,aide
+dis moi quels criteres puis-je utiliser pour la recherche,criteres_recherche
+salam !,salutation
+je souhaite louer un logement a tanger,recherche_location
+je veux voir l'annonce 126,details_annonce
+s'il vous plait comment contacter l'agence ?,contact_agence
+super merci !,remerciement
+s'il vous plait comment financer mon achat svp,financement
+dis moi comment joindre un conseiller merci,contact_agence
+je veux louer un studio a casablanca,recherche_location
+dis moi quel apport faut-il pour acheter,financement
+genial merci chatbot,remerciement
+bye !,au_revoir
+salut je veux parler a un agent,contact_agence
+prix moyen des loyers a casablanca,info_prix
+je voudrais louer un villa pas cher,recherche_location
+svp quel apport faut-il pour acheter merci,financement
+je cherche une location a meknès budget 3 500 dh,recherche_location
+salut je voudrais visiter l'appartement merci,visite
+j'aimerais savoir quels criteres puis-je utiliser pour la recherche ?,criteres_recherche
+quel est le prix moyen d'un maison a meknès,info_prix
+montre l'annonce 322,details_annonce
+studio a vendre tanger maximum 1500000 dh,recherche_achat
+bonsoir svp,salutation
+bonsoir chatbot,salutation
+s'il vous plait je veux parler a un agent s'il vous plait,contact_agence
+est-ce que l'immobilier est cher a tétouan,info_prix
+s'il vous plait quels sont les criteres de recherche s'il vous plait,criteres_recherche
+svp peut-on visiter ce weekend svp,visite
+location pas chere a tétouan,recherche_location
+peux-tu me decrire l'annonce 94,details_annonce
+excusez moi comment affiner ma recherche,criteres_recherche
+j'aimerais savoir faut-il un garant pour louer merci,documents_location
+donne moi plus de details sur l'annonce 33,details_annonce
+combien coute un appartement a marrakech,info_prix
+bonjour quelles sont les conditions du pret immobilier,financement
+svp est-ce que je peux filtrer par nombre de chambres,criteres_recherche
+je veux louer un riad a marrakech,recherche_location
+bonne journee tout le monde,au_revoir
+parle moi de l'annonce numero 352,details_annonce
+vente villa marrakech 800k dh,recherche_achat
+combien coute un villa a rabat,info_prix
+je veux louer un riad a meknès,recherche_location
+s'il vous plait comment prendre rendez-vous pour une visite merci,visite
+quels appartements sont en vente a meknès,recherche_achat
+dis moi je veux une location merci,recherche_location
+dis moi que faut-il fournir pour une location s'il vous plait,documents_location
+svp combien de mois de caution merci,documents_location
+excusez moi quels sont les frais de notaire svp,financement
+bonjour quel apport faut-il pour acheter svp,financement
+combien coute la location d'un studio a rabat,info_prix
+combien de mois de caution,documents_location
+informations sur l'annonce 303,details_annonce
+quels appartements sont en vente a casablanca,recherche_achat
+details annonce numero 372,details_annonce
+genial merci svp,remerciement
+salut comment prendre rendez-vous pour une visite merci,visite
+salut chatbot chatbot,salutation
+svp sur quels criteres puis-je rechercher un logement merci,criteres_recherche
+salut combien de mois de caution,documents_location
+annonce 91 details,details_annonce
+bonjour quels filtres sont disponibles s'il vous plait,criteres_recherche
+je voudrais louer un maison pas cher,recherche_location
+excusez moi taux du credit immobilier svp,financement
+salut faut-il un garant pour louer ?,documents_location
+salut que faut-il fournir pour une location,documents_location
+ou se trouve votre agence,contact_agence
+quels studios sont en vente a fès,recherche_achat
+svp taux du credit immobilier ?,financement
+comment filtrer les annonces,criteres_recherche
+je voudrais visiter l'appartement,visite
+a bientot !,au_revoir
+salam alaykoum,salutation
+salut quels sont les frais de notaire svp,financement
+bonjour comment constituer un dossier de location merci,documents_location
+je veux voir l'annonce 128,details_annonce
+svp comment affiner ma recherche svp,criteres_recherche
+salut adresse de l'agence s'il vous plait,contact_agence
+excusez moi peut-on visiter ce weekend svp,visite
+villa en location 4 chambres tétouan 3000 dh,recherche_location
+quel est le loyer moyen a marrakech,info_prix
+je cherche un appartement a vendre a marrakech,recherche_achat
+dis moi email de l'agence,contact_agence
+studio a vendre casablanca maximum 800k dh,recherche_achat
+informations sur l'annonce 397,details_annonce
+je cherche a acheter un riad avec un budget de 1500000 dh,recherche_achat
+quelles sont les conditions du pret immobilier svp,financement
+bonjour numero de telephone de l'agence ?,contact_agence
+merci et au revoir !,au_revoir
+comment utiliser ce chatbot s'il vous plait,aide
+j'aimerais savoir je voudrais visiter l'appartement merci,visite
+je veux louer un riad a casablanca,recherche_location
+maison a louer meknès moins de 3000 dh par mois,recherche_location
+excusez moi frais d'enregistrement achat immobilier ?,financement
+quelles sont les conditions du pret immobilier,financement
+location riad tétouan,recherche_location
+svp comment financer mon achat merci,financement
+coucou,salutation
+quel est le prix moyen d'un appartement a rabat,info_prix
+salut frais d'agence immobiliere ?,financement
+maison en location 2 chambres casablanca 5000 dh,recherche_location
+donne moi plus de details sur l'annonce 109,details_annonce
+les prix sont-ils eleves a tétouan,info_prix
+frais d'agence immobiliere svp,financement
+svp quels documents faut-il pour louer ?,documents_location
+montre l'annonce 21,details_annonce
+excusez moi comment prendre rendez-vous pour une visite,visite
+dis moi comment ca marche ?,aide
+parle moi de l'annonce numero 133,details_annonce
+je veux voir l'annonce 189,details_annonce
+je veux voir l'annonce 293,details_annonce
+salut ou se trouve votre agence svp,contact_agence
+dis moi je veux visiter un bien s'il vous plait,visite
+excusez moi je veux parler a un agent s'il vous plait,contact_agence
+excusez moi ou se trouve votre agence s'il vous plait,contact_agence
+comment joindre un conseiller,contact_agence
+vente villa agadir 500000 dh,recherche_achat
+shukran chatbot,remerciement
+j'aimerais savoir je voudrais visiter l'appartement svp,visite
+excusez moi combien de mois de caution ?,documents_location
+je cherche a acheter un villa avec un budget de 500000 dh,recherche_achat
+je voudrais louer un studio pas cher,recherche_location
+y a-t-il des riads a louer a meknès,recherche_location
+vente studio casablanca 2000000 dh,recherche_achat
+que peux-tu faire,aide
+est-ce que l'immobilier est cher a casablanca,info_prix
+je cherche une location a tétouan budget 8000 dh,recherche_location
+je veux visiter un bien,visite
+achat riad tanger,recherche_achat
+salut quels criteres puis-je utiliser pour la recherche svp,criteres_recherche
+les prix sont-ils eleves a marrakech,info_prix
+salut comment constituer un dossier de location merci,documents_location
+je veux acheter un appartement a meknès,recherche_achat
+je dois partir a bientot,au_revoir
+maison en location 5 chambres casablanca 3 500 dh,recherche_location
+je veux acheter un maison a fès,recherche_achat
+quand puis-je visiter svp,visite
+bonjour comment prendre rendez-vous pour une visite ?,visite
+details annonce numero 353,details_annonce
+merci pour votre aide svp,remerciement
+quels documents faut-il pour louer,documents_location
+cherche location appartement budget 5000 mad,recherche_location
+je cherche un riad a louer a agadir,recherche_location
+achat villa 2 chambres budget 800k mad,recherche_achat
+je cherche un villa a vendre a marrakech,recherche_achat
+ciao,au_revoir
+location pas chere a agadir,recherche_location
+parle moi de l'annonce numero 263,details_annonce
+svp j'ai besoin d'aide merci,aide
+svp comment prendre rendez-vous pour une visite,visite
+j'aimerais savoir quelles sont les conditions du pret immobilier svp,financement
+organiser une visite ?,visite
+s'il vous plait puis-je avoir un credit pour acheter s'il vous plait,financement
+bonjour explique moi ton role svp,aide
+je souhaite acquérir un riad,recherche_achat
+details annonce numero 341,details_annonce
+parfait merci tout le monde,remerciement
+reserver une visite svp,visite
+je veux acheter un appartement a tanger,recherche_achat
+merci et au revoir,au_revoir
+j'aimerais savoir email de l'agence ?,contact_agence
+s'il vous plait je veux acheter un logement ?,recherche_achat
+je cherche une location a rabat budget 6000 dh,recherche_location
+quels villas sont en vente a meknès,recherche_achat
+svp ou se trouve votre agence ?,contact_agence
+combien de mois de depot de garantie,documents_location
+excusez moi que sais-tu faire s'il vous plait,aide
+quand puis-je visiter merci,visite
+s'il vous plait aide moi svp,aide
+excusez moi quels criteres puis-je utiliser pour la recherche ?,criteres_recherche
+peux-tu me decrire l'annonce 374,details_annonce
+svp comment utiliser ce chatbot ?,aide
+les prix sont-ils eleves a agadir,info_prix
+je veux louer un studio a tanger,recherche_location
+salut documents necessaires pour louer svp,documents_location
+montre moi les locations disponibles a marrakech,recherche_location
+merci !,remerciement
+bonjour horaires de l'agence,contact_agence
+quel est le loyer moyen a agadir,info_prix
+faut-il un garant pour louer ?,documents_location
+je cherche a acheter un studio avec un budget de 800k dh,recherche_achat
+salam a bientot tout le monde,au_revoir
+prix moyen des loyers a fès,info_prix
+combien de frais en plus du prix d'achat ?,financement
+bonjour svp,salutation
+annonce 127 details,details_annonce
+super merci tout le monde,remerciement
+comment utiliser ce chatbot,aide
+excusez moi je veux une location s'il vous plait,recherche_location
+dis moi puis-je avoir un credit pour acheter merci,financement
+hello !,salutation
+excusez moi que faut-il fournir pour une location s'il vous plait,documents_location
+je veux acheter un villa a tétouan,recherche_achat
+les prix sont-ils eleves a rabat,info_prix
+je cherche un maison de 2 chambres en location a tanger,recherche_location
+au revoir svp,au_revoir
+achat appartement meknès,recherche_achat
+j'aimerais savoir quels papiers pour louer un appartement svp,documents_location
+excusez moi je voudrais visiter l'appartement ?,visite
+combien coute un appartement a tétouan,info_prix
+peux-tu me decrire l'annonce 309,details_annonce
+comment contacter l'agence,contact_agence
+puis-je voir le logement sur place svp,visite
+s'il vous plait comment contacter l'agence,contact_agence
+est-ce que je peux filtrer par nombre de chambres svp,criteres_recherche
+montre moi les biens a vendre a marrakech,recherche_achat
+dis moi que sais-tu faire,aide
+super merci svp,remerciement
+j'aimerais savoir comment obtenir un credit immobilier svp,financement
+quel est le prix du m2 a tétouan,info_prix
+dis moi frais d'enregistrement achat immobilier,financement
+salut svp,salutation
+combien de frais en plus du prix d'achat s'il vous plait,financement
+cherche location maison budget 5000 mad,recherche_location
+numero de telephone de l'agence,contact_agence
+excusez moi reserver une visite s'il vous plait,visite
+montre l'annonce 106,details_annonce
+je souhaite acquérir un villa,recherche_achat
+svp combien de frais en plus du prix d'achat merci,financement
+svp combien de mois de depot de garantie merci,documents_location
+combien de mois de caution svp,documents_location
+achat villa 1 chambres budget 1500000 mad,recherche_achat
+prix du metre carre a rabat,info_prix
+je cherche un appartement a louer a tétouan,recherche_location
+villa en location 4 chambres meknès 3 500 dh,recherche_location
+bonjour est-ce que quelqu'un peut m'aider svp,salutation
+s'il vous plait organiser une visite ?,visite
+je souhaite acquérir un studio,recherche_achat
+prix du metre carre a tanger,info_prix
+details annonce numero 352,details_annonce
+achat appartement fès,recherche_achat
+documents necessaires pour louer,documents_location
+je veux investir dans l'immobilier a meknès,recherche_achat
+excusez moi puis-je avoir un credit pour acheter svp,financement
+cherche location studio budget 6000 mad,recherche_location
+quels documents faut-il pour louer svp,documents_location
+achat riad 3 chambres budget 2000000 mad,recherche_achat
+les prix sont-ils eleves a meknès,info_prix
+quelles sont les options de recherche ?,criteres_recherche
+je souhaite acquérir un maison,recherche_achat
+y a-t-il des villas a louer a casablanca,recherche_location
+merci beaucoup chatbot,remerciement
+salut comment obtenir un credit immobilier svp,financement
+combien coute un maison a tanger,info_prix
+salut organiser une visite,visite
+merci pour votre aide tout le monde,remerciement
+je cherche un appartement a vendre a meknès,recherche_achat
+tres utile merci chatbot,remerciement
+j'aimerais savoir peut-on chercher par quartier svp,criteres_recherche
+quels villas sont en vente a fès,recherche_achat
+parle moi de l'annonce numero 238,details_annonce
+dis moi adresse de l'agence ?,contact_agence
+achat riad 3 chambres budget 500000 mad,recherche_achat
+j'aimerais savoir email de l'agence,contact_agence
+dis moi je veux acheter un logement ?,recherche_achat
+salut comment obtenir un credit immobilier,financement
+excusez moi peut-on chercher par quartier merci,criteres_recherche
+quel est le loyer moyen a casablanca,info_prix
+est-ce que l'immobilier est cher a rabat,info_prix
+peux-tu me decrire l'annonce 90,details_annonce
+bonjour quels papiers pour louer un appartement,documents_location
+s'il vous plait combien de frais en plus du prix d'achat,financement
+bonjour email de l'agence,contact_agence
+donne moi plus de details sur l'annonce 81,details_annonce
+j'aimerais savoir frais d'enregistrement achat immobilier ?,financement
+bonjour quel apport faut-il pour acheter merci,financement
+svp je veux une location,recherche_location
+vente studio tanger 1000000 dh,recherche_achat
+reserver une visite ?,visite
